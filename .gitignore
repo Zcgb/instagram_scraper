@@ -1,0 +1,11 @@
+session.json
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+testing/
+server.log
+server_err.log
+*.egg-info/
+.DS_Store
